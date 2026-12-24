@@ -1,0 +1,9 @@
+# Synthetic data snapshot identifier, not a real storage location
+model_name: readmission-risk-demo
+data:
+  asset_name: contoso-readmissions-synthetic
+  version: "2026-08-01-v1"
+  snapshot_uri: "synthetic://contoso-readmissions/2026-08-01-v1"
+training:
+  random_seed: 42
+  test_fraction: 0.2
