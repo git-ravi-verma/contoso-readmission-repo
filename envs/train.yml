@@ -1,0 +1,11 @@
+# Synthetic ML training environment — demonstration only
+name: contoso-readmission-train
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - scikit-learn==1.4.2
+      - pandas==2.2.2
+      - numpy==1.26.4
